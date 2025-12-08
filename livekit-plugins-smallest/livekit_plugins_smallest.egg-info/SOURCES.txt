@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+setup.py
+livekit/plugins/smallest/__init__.py
+livekit/plugins/smallest/log.py
+livekit/plugins/smallest/models.py
+livekit/plugins/smallest/py.typed
+livekit/plugins/smallest/tts.py
+livekit/plugins/smallest/version.py
+livekit_plugins_smallest.egg-info/PKG-INFO
+livekit_plugins_smallest.egg-info/SOURCES.txt
+livekit_plugins_smallest.egg-info/dependency_links.txt
+livekit_plugins_smallest.egg-info/requires.txt
+livekit_plugins_smallest.egg-info/top_level.txt

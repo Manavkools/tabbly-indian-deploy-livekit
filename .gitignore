@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.log
+*.wav
+*.json
+env.local
+.env.local
+.env.example
+nohup.out
+call-recordings/
+recordings/
+transcripts/
+client_secret_*.json
+tabbly-*.json
+*.json
+!package.json
+!package-lock.json

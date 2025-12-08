@@ -1,0 +1,91 @@
+2024-11-17 08:28:00,138 - [36mDEBUG[0m asyncio - Using selector: EpollSelector [90m[0m
+2024-11-17 08:28:00,149 - [35mDEV [0m livekit.agents - Watching /home/ec2-user/new/modular-microservice-hrffse [90m[0m
+2024-11-17 08:28:01,625 - [36mDEBUG[0m asyncio - Using selector: EpollSelector [90m[0m
+2024-11-17 08:28:01,630 - [32mINFO[0m livekit.agents - starting worker [90m{"version": "0.11.1", "rtc-version": "0.18.0"}[0m
+2024-11-17 08:28:01,746 - [32mINFO[0m livekit.agents - registered worker [90m{"id": "AW_UTqHbHhfjdNA", "region": "Germany", "protocol": 15, "node_id": "NC_DFRA1A_WDTMsPvTk8q9"}[0m
+2024-11-17 08:42:00,384 - [32mINFO[0m livekit.agents - received job request [90m{"job_id": "AJ_gKJRg6oC4H9G", "dispatch_id": "", "room_name": "Room-A6k61Zlz9nV3rpdRjaoC", "agent_name": "", "resuming": false}[0m
+2024-11-17 08:42:01,802 - [36mDEBUG[0m asyncio - Using selector: EpollSelector [90m{"pid": 11718}[0m
+2024-11-17 08:42:01,803 - [32mINFO[0m livekit.agents - initializing process [90m{"pid": 11718}[0m
+2024-11-17 08:42:01,892 - [32mINFO[0m livekit.agents - process initialized [90m{"pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:01,894 - [32mINFO[0m voice-agent - Connecting to room Room-A6k61Zlz9nV3rpdRjaoC [90m{"pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:02,197 - [32mINFO[0m voice-agent - Starting voice assistant for participant A6k61Zlz9nV3rpdRjaoC [90m{"pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:02,197 - [36mDEBUG[0m voice-agent - Participant details: kind=3, attributes={'sip.trunkPhoneNumber': '+12562978118', 'sip.callStatus': 'dialing', 'sip.phoneNumber': '+917359056097', 'sip.trunkID': 'ST_CFcSKn9YQhkm', 'sip.callID': 'SCL_x7m296XETcc5'} [90m{"pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:02,197 - [33mWARNING[0m voice-agent - Twilio Account SID is missing for this SIP participant. [90m{"pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:02,197 - [33mWARNING[0m voice-agent - Twilio Call SID is missing for this SIP participant. [90m{"pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:03,596 - [36mDEBUG[0m grpc._cython.cygrpc - Using AsyncIOEngine.POLLER as I/O engine [90m{"pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:09,005 - [36mDEBUG[0m livekit.agents.pipeline - speech playout started [90m{"speech_id": "362c748a3b4d", "pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:09,039 - [36mDEBUG[0m livekit.agents - http_session(): creating a new httpclient ctx [90m{"pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:10,466 - [36mDEBUG[0m livekit.agents.pipeline - speech playout finished [90m{"speech_id": "362c748a3b4d", "interrupted": false, "pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:10,466 - [36mDEBUG[0m livekit.agents.pipeline - committed agent speech [90m{"agent_transcript": " Hey bro, how are you?", "interrupted": false, "speech_id": "362c748a3b4d", "pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:14,519 - [36mDEBUG[0m livekit.agents.pipeline - received user transcript [90m{"user_transcript": "Hello?", "pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:14,896 - [36mDEBUG[0m livekit.agents.pipeline - validated agent reply [90m{"speech_id": "6485f7094afb", "pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1731832934.917401   11749 fork_posix.cc:77] Other threads are currently calling into gRPC, skipping fork() handlers
+2024-11-17 08:42:15,781 - [36mDEBUG[0m livekit.agents.pipeline - speech playout started [90m{"speech_id": "6485f7094afb", "pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:24,416 - [36mDEBUG[0m livekit.agents.pipeline - speech playout finished [90m{"speech_id": "6485f7094afb", "interrupted": false, "pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:24,416 - [36mDEBUG[0m livekit.agents.pipeline - committed agent speech [90m{"agent_transcript": " Hey there! I see you created a customer support ticket. I'm Sankalp, and I'm here to help you out with any technical issues you're facing. How can I assist you today?", "interrupted": false, "speech_id": "6485f7094afb", "pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:28,397 - [36mDEBUG[0m livekit.agents.pipeline - received user transcript [90m{"user_transcript": "You tell me how can you help me?", "pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:28,807 - [36mDEBUG[0m livekit.agents.pipeline - validated agent reply [90m{"speech_id": "f98f6097822c", "pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:29,615 - [36mDEBUG[0m livekit.agents.pipeline - speech playout started [90m{"speech_id": "f98f6097822c", "pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:38,183 - [36mDEBUG[0m livekit.agents.pipeline - speech playout finished [90m{"speech_id": "f98f6097822c", "interrupted": false, "pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:42:38,183 - [36mDEBUG[0m livekit.agents.pipeline - committed agent speech [90m{"agent_transcript": " Well, I can definitely help you with technical issues related to tabbly.io. Just let me know what seems to be the problem, and I'll do my best to assist you.", "interrupted": false, "speech_id": "f98f6097822c", "pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:43:00,508 - [32mINFO[0m livekit.agents - job exiting [90m{"reason": "room disconnected", "pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:43:00,507 - [36mDEBUG[0m livekit.agents - shutting down job task [90m{"reason": "room disconnected", "user_initiated": false, "pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:43:00,507 - [36mDEBUG[0m livekit.agents - http_session(): closing the httpclient ctx [90m{"pid": 11718, "job_id": "AJ_gKJRg6oC4H9G"}[0m
+2024-11-17 08:43:28,518 - [33mWARNING[0m watchfiles.main - received signal Signals.SIGTERM, raising KeyboardInterrupt [90m[0m
+2024-11-17 08:43:29,667 - [33mWARNING[0m watchfiles.main - received signal Signals.SIGTERM, raising KeyboardInterrupt [90m[0m
+Error in atexit._run_exitfuncs:
+Traceback (most recent call last):
+  File "/usr/lib64/python3.9/multiprocessing/popen_fork.py", line 27, in poll
+    pid, sts = os.waitpid(self.pid, flag)
+  File "/home/ec2-user/new/modular-microservice-hrffse/venv/lib64/python3.9/site-packages/watchfiles/run.py", line 427, in raise_keyboard_interrupt
+    raise KeyboardInterrupt
+KeyboardInterrupt
+2024-11-17 08:43:38,824 - [32mINFO[0m livekit.agents - received job request [90m{"job_id": "AJ_cjQmEasn9ZLu", "dispatch_id": "", "room_name": "Room-b6Q8LsfviSbvCyCyViEa", "agent_name": "", "resuming": false}[0m
+2024-11-17 08:43:40,164 - [36mDEBUG[0m asyncio - Using selector: EpollSelector [90m{"pid": 11910}[0m
+2024-11-17 08:43:40,164 - [32mINFO[0m livekit.agents - initializing process [90m{"pid": 11910}[0m
+2024-11-17 08:43:40,241 - [32mINFO[0m livekit.agents - process initialized [90m{"pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:43:40,242 - [32mINFO[0m voice-agent - Connecting to room Room-b6Q8LsfviSbvCyCyViEa [90m{"pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:43:40,601 - [32mINFO[0m voice-agent - Starting voice assistant for participant b6Q8LsfviSbvCyCyViEa [90m{"pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:43:40,602 - [36mDEBUG[0m voice-agent - Participant details: kind=3, attributes={'sip.trunkPhoneNumber': '+12562978118', 'sip.trunkID': 'ST_CFcSKn9YQhkm', 'sip.phoneNumber': '+917359056097', 'sip.callStatus': 'dialing', 'sip.callID': 'SCL_XZJdP23sMK6M'} [90m{"pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:43:40,602 - [33mWARNING[0m voice-agent - Twilio Account SID is missing for this SIP participant. [90m{"pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:43:40,602 - [33mWARNING[0m voice-agent - Twilio Call SID is missing for this SIP participant. [90m{"pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:43:42,192 - [36mDEBUG[0m grpc._cython.cygrpc - Using AsyncIOEngine.POLLER as I/O engine [90m{"pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:43:45,552 - [36mDEBUG[0m livekit.agents.pipeline - speech playout started [90m{"speech_id": "db5a636e1829", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:43:45,619 - [36mDEBUG[0m livekit.agents - http_session(): creating a new httpclient ctx [90m{"pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:43:47,012 - [36mDEBUG[0m livekit.agents.pipeline - speech playout finished [90m{"speech_id": "db5a636e1829", "interrupted": false, "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:43:47,012 - [36mDEBUG[0m livekit.agents.pipeline - committed agent speech [90m{"agent_transcript": " Hey bro, how are you?", "interrupted": false, "speech_id": "db5a636e1829", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:43:49,499 - [36mDEBUG[0m livekit.agents.pipeline - received user transcript [90m{"user_transcript": "I'm good. Tell me.", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:43:49,933 - [36mDEBUG[0m livekit.agents.pipeline - validated agent reply [90m{"speech_id": "3d893b172a20", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1731833029.948003   11944 fork_posix.cc:77] Other threads are currently calling into gRPC, skipping fork() handlers
+2024-11-17 08:43:50,945 - [36mDEBUG[0m livekit.agents.pipeline - speech playout started [90m{"speech_id": "3d893b172a20", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:43:59,518 - [36mDEBUG[0m livekit.agents.pipeline - speech playout finished [90m{"speech_id": "3d893b172a20", "interrupted": false, "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:43:59,519 - [36mDEBUG[0m livekit.agents.pipeline - committed agent speech [90m{"agent_transcript": " Hey, I see you created a customer support ticket. I'm Sankalp, and I'm here to help you with any technical issues you might be facing. How can I assist you today?", "interrupted": false, "speech_id": "3d893b172a20", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:03,857 - [36mDEBUG[0m livekit.agents.pipeline - received user transcript [90m{"user_transcript": "You tell me", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:04,928 - [36mDEBUG[0m livekit.agents.pipeline - validated agent reply [90m{"speech_id": "e030b6f54063", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:05,607 - [36mDEBUG[0m livekit.agents.pipeline - speech playout started [90m{"speech_id": "e030b6f54063", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:11,811 - [36mDEBUG[0m livekit.agents.pipeline - speech playout finished [90m{"speech_id": "e030b6f54063", "interrupted": false, "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:11,812 - [36mDEBUG[0m livekit.agents.pipeline - committed agent speech [90m{"agent_transcript": " Alright, I'm here for you. How about we schedule a ticket resolution session on Sunday between 10 am to 9 pm?", "interrupted": false, "speech_id": "e030b6f54063", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:17,562 - [36mDEBUG[0m livekit.agents.pipeline - received user transcript [90m{"user_transcript": "We can we can certainly do it.", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:17,938 - [36mDEBUG[0m livekit.agents.pipeline - validated agent reply [90m{"speech_id": "a2ea0a5ccc5f", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:18,930 - [36mDEBUG[0m livekit.agents.pipeline - speech playout started [90m{"speech_id": "a2ea0a5ccc5f", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:27,961 - [36mDEBUG[0m livekit.agents.pipeline - speech playout finished [90m{"speech_id": "a2ea0a5ccc5f", "interrupted": false, "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:27,961 - [36mDEBUG[0m livekit.agents.pipeline - committed agent speech [90m{"agent_transcript": " Perfect! Let's go ahead and schedule that ticket resolution session for Sunday between 10 am to 9 pm. Is there a specific time within that window that works best for you?", "interrupted": false, "speech_id": "a2ea0a5ccc5f", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:31,719 - [36mDEBUG[0m livekit.agents.pipeline - received user transcript [90m{"user_transcript": "No. Not really.", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:32,096 - [36mDEBUG[0m livekit.agents.pipeline - validated agent reply [90m{"speech_id": "7d4b7857f9c3", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:33,196 - [36mDEBUG[0m livekit.agents.pipeline - speech playout started [90m{"speech_id": "7d4b7857f9c3", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:39,966 - [36mDEBUG[0m livekit.agents.pipeline - speech playout finished [90m{"speech_id": "7d4b7857f9c3", "interrupted": false, "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:39,966 - [36mDEBUG[0m livekit.agents.pipeline - committed agent speech [90m{"agent_transcript": " No worries, we can pick a time within that window that works for both of us. How about we confirm the time slot closer to Sunday?", "interrupted": false, "speech_id": "7d4b7857f9c3", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:42,962 - [36mDEBUG[0m livekit.agents.pipeline - received user transcript [90m{"user_transcript": "Not really.", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:43,474 - [36mDEBUG[0m livekit.agents.pipeline - validated agent reply [90m{"speech_id": "ad3693b85f6a", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:44,185 - [36mDEBUG[0m livekit.agents.pipeline - speech playout started [90m{"speech_id": "ad3693b85f6a", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:52,264 - [36mDEBUG[0m livekit.agents.pipeline - speech playout finished [90m{"speech_id": "ad3693b85f6a", "interrupted": false, "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:44:52,265 - [36mDEBUG[0m livekit.agents.pipeline - committed agent speech [90m{"agent_transcript": " Alright, no problem at all. Just reach out to me when you have a specific time in mind, and we'll set it up. I'm here to assist you whenever you're ready.", "interrupted": false, "speech_id": "ad3693b85f6a", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:45:21,700 - [32mINFO[0m livekit.agents - job exiting [90m{"reason": "", "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:45:21,698 - [33mWARNING[0m livekit - livekit::rtc_engine:430:livekit::rtc_engine - received session close: "signal client closed: \"stream closed\"" UnknownReason Resume [90m{"pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:45:21,699 - [36mDEBUG[0m livekit.agents - shutting down job task [90m{"reason": "", "user_initiated": false, "pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 08:45:21,699 - [36mDEBUG[0m livekit.agents - http_session(): closing the httpclient ctx [90m{"pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+FATAL: exception not rethrown
+2024-11-17 08:46:20,037 - [31mERROR[0m livekit.agents - job process exited with non-zero exit code -6 [90m{"pid": 11910, "job_id": "AJ_cjQmEasn9ZLu"}[0m
+2024-11-17 10:13:09,814 - [32mINFO[0m livekit.agents - shutting down worker [90m{"id": "AW_UTqHbHhfjdNA"}[0m

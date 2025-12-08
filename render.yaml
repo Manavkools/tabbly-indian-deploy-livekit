@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: livekit-agent
+    env: docker
+    plan: free
+    repo: https://github.com/Manavkools/modular-microservice-hrffse
+    branch: main
+    dockerCommand: python agent.py start
+    envVars:
+      - fromGroup: agent-example-env-group
+    healthCheckPath: /health
