@@ -3,7 +3,7 @@ region: nyc
 services:
   - name: livekit-agent-worker
     github:
-      repo: Manavkools/livekit-deploy-in
+      repo: Manavkools/tabbly-indian-deploy-livekit
       branch: main
       deploy_on_push: true
     dockerfile_path: Dockerfile
