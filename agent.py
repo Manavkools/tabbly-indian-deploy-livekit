@@ -2302,14 +2302,21 @@ Duration: {enhanced_transcript['session_duration_seconds']:.1f} seconds
 # Health check HTTP server for DigitalOcean App Platform
 class HealthCheckHandler(BaseHTTPRequestHandler):
     def do_GET(self):
-        if self.path == '/health':
+        if self.path == '/health' or self.path == '/':
             self.send_response(200)
             self.send_header('Content-type', 'application/json')
             self.end_headers()
-            self.wfile.write(json.dumps({'status': 'healthy', 'service': 'livekit-agent'}).encode())
+            response = json.dumps({
+                'status': 'healthy', 
+                'service': 'livekit-agent',
+                'timestamp': datetime.now().isoformat()
+            })
+            self.wfile.write(response.encode())
         else:
             self.send_response(404)
+            self.send_header('Content-type', 'application/json')
             self.end_headers()
+            self.wfile.write(json.dumps({'error': 'Not found'}).encode())
     
     def log_message(self, format, *args):
         # Suppress default logging to avoid noise
@@ -2317,15 +2324,26 @@ class HealthCheckHandler(BaseHTTPRequestHandler):
 
 def start_health_check_server():
     """Start a simple HTTP health check server in a background thread."""
-    port = int(os.getenv('PORT', '8081'))
-    server = HTTPServer(('0.0.0.0', port), HealthCheckHandler)
-    logger.info(f"Health check server started on port {port}")
-    server.serve_forever()
+    try:
+        port = int(os.getenv('PORT', '8081'))
+        server = HTTPServer(('0.0.0.0', port), HealthCheckHandler)
+        logger.info(f"Health check server started on port {port}")
+        server.serve_forever()
+    except Exception as e:
+        logger.error(f"Failed to start health check server: {e}")
+        # Don't exit - let the agent continue even if health check fails
 
 if __name__ == "__main__":
     # Start health check server in background thread
     health_thread = threading.Thread(target=start_health_check_server, daemon=True)
     health_thread.start()
     
+    # Give health check server a moment to start
+    time.sleep(1)
+    
     # Start LiveKit agent
-    agents.cli.run_app(agents.WorkerOptions(entrypoint_fnc=entrypoint, agent_name="central",))
+    try:
+        agents.cli.run_app(agents.WorkerOptions(entrypoint_fnc=entrypoint, agent_name="central",))
+    except Exception as e:
+        logger.error(f"Failed to start LiveKit agent: {e}")
+        raise

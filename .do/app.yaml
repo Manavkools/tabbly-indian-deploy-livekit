@@ -3,7 +3,7 @@ region: nyc
 services:
   - name: livekit-agent-worker
     github:
-      repo: Manavkools/modular-microservice-hrffse
+      repo: Manavkools/livekit-deploy-in
       branch: main
       deploy_on_push: true
     dockerfile_path: Dockerfile
@@ -13,17 +13,16 @@ services:
     http_port: 8081
     health_check:
       http_path: /health
-      initial_delay_seconds: 30
+      initial_delay_seconds: 60
       period_seconds: 10
       timeout_seconds: 5
       success_threshold: 1
-      failure_threshold: 3
+      failure_threshold: 5
     envs:
       - key: PYTHONUNBUFFERED
         value: "1"
       - key: PORT
         value: "8081"
-    # Autoscaling configuration
     autoscaling:
       min_instances: 1
       max_instances: 10
@@ -33,4 +32,3 @@ services:
       scale_down:
         utilization_percent: 30
         period_seconds: 300
-

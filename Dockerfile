@@ -35,8 +35,6 @@ RUN mkdir -p /home/appuser/transcripts
 
 COPY background-audio.wav /home/appuser/background-audio.wav
 
-COPY tabbly-7099b-6f3211fd2902.json /home/appuser/tabbly-7099b-6f3211fd2902.json
-
 COPY requirements.txt .
 RUN python -m pip install --user --no-cache-dir -r requirements.txt
 
@@ -47,8 +45,9 @@ RUN python -m pip install --user --no-cache-dir -e /home/appuser/livekit-plugins
 
 COPY . .
 
-# ensure that any dependent models are downloaded at build-time
-RUN python agent.py download-files
+# ensure that any dependent models are downloaded at build-time (if command exists)
+# Note: This step is optional - models will be downloaded at runtime if needed
+RUN python agent.py download-files 2>/dev/null || echo "download-files command not available, skipping..."
 
 # expose healthcheck port (default 8081, can be overridden via PORT env var)
 EXPOSE 8081

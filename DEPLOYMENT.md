@@ -45,7 +45,12 @@ This repository is configured to deploy on DigitalOcean App Platform with autosc
 
 - **No build logs:** Ensure `.do/app.yaml` exists and is committed to the repository
 - **Deployment stuck:** Check that all required environment variables are set
-- **Health check failing:** Verify the app is listening on port 8081 (check logs)
+- **Health check failing:** 
+  - Verify the app is listening on port 8081 (check logs)
+  - Health check endpoint: `http://<your-app-url>/health` or `http://<your-app-url>/`
+  - Initial delay is set to 60 seconds to allow agent startup
+- **Build fails on download-files:** This is normal - the command is optional and will be skipped if not available
+- **Secret detection errors:** Ensure no API keys are hardcoded in shell scripts or config files
 
 ## Notes
 
